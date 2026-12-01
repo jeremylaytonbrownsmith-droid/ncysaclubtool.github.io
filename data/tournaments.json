@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:34:44.245Z",
+  "updated": "2026-12-01T16:05:08.856Z",
   "source": "https://playmetricssports.com/g/tournaments/138/North-Carolina",
   "statedCount": 19,
   "count": 19,
@@ -190,7 +190,7 @@
       "city": "Asheville, NC",
       "ages": "Female U10–U14",
       "venue": null,
-      "registrationOpen": false,
+      "registrationOpen": true,
       "registrationCloses": "2027-01-25",
       "registerUrl": "https://soccer.sincsports.com/register/start.aspx?tid=ABYSA1&tab=2&sub=0",
       "scheduleUrl": "https://soccer.sincsports.com/schedule.aspx?tid=ABYSA1&tab=3&sub=1",
