@@ -1,25 +1,27 @@
 {
-  "updated": "2026-12-06T20:30:42.745Z",
+  "updated": "2026-12-07T02:33:15.059Z",
   "source": "https://playmetricssports.com/g/tournaments/138/North-Carolina",
-  "statedCount": 19,
-  "count": 19,
+  "statedCount": 18,
+  "count": 18,
   "complete": true,
   "tournaments": [
     {
-      "id": 104,
-      "name": "HFC Riverside Senior Girls Showcase",
+      "id": "ncysa-2026-abysa-riverside-sr-girls-showcase",
+      "name": "2026 ABYSA Riverside Sr Girls Showcase",
       "start": "2026-12-05",
       "end": "2026-12-06",
       "city": "Asheville, NC",
-      "ages": "Female U16–U17, U18+",
+      "ages": "U16–U19 Girls",
       "venue": null,
       "registrationOpen": false,
-      "registrationCloses": "2026-11-16",
-      "registerUrl": "https://soccer.sincsports.com/register/start.aspx?tid=HFCRSG&tab=6&sub=0",
-      "scheduleUrl": "https://soccer.sincsports.com/schedule.aspx?tid=HFCRSG&tab=2&sub=1",
-      "websiteUrl": "https://soccer.sincsports.com/TTContent.aspx?tid=HFCRSG&tab=1",
-      "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5781/logo",
-      "ncysaUrl": "https://www.ncsoccer.org/ncsanctionedtournamentpage/2026-abysa-riverside-sr-girls-showcase/"
+      "registrationCloses": null,
+      "registerUrl": null,
+      "scheduleUrl": null,
+      "websiteUrl": "https://www.abysa.org/",
+      "ncysaUrl": "https://www.ncsoccer.org/ncsanctionedtournamentpage/2026-abysa-riverside-sr-girls-showcase/",
+      "clubUrl": "https://www.abysa.org/",
+      "logo": "https://www.ncsoccer.org/wp-content/uploads/sites/167/2025/11/ASHEVILLE-BUNCOMBE-YSAHIGHLAND-FC.jpg",
+      "pm": false
     },
     {
       "id": 105,
@@ -342,5 +344,5 @@
       "logoFrom": "ncysa"
     }
   ],
-  "notInPlayMetrics": 2
+  "notInPlayMetrics": 3
 }
