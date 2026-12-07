@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-23T12:38:54.465Z",
+ "updated": "2026-12-07T13:24:04.735Z",
  "note": "Sanctioned tournaments that have already been played. Kept by scripts/archive-past.mjs.",
- "count": 28,
+ "count": 29,
  "tournaments": [
   {
    "id": "past-2026-csa-dsg-girls-invitational-2026-08-15",
@@ -338,6 +338,18 @@
    "ncysaUrl": "https://www.ncsoccer.org/ncsanctionedtournamentpage/2026-whyfc-fall-beach-classic/",
    "websiteUrl": "https://soccer.sincsports.com/TTContent.aspx?tid=BEACH&tab=1",
    "logo": "https://www.ncsoccer.org/wp-content/uploads/sites/167/2025/11/WILMINGTON-HAMMERHEADS-YOUTH-FC.png"
+  },
+  {
+   "id": "ncysa-2026-abysa-riverside-sr-girls-showcase",
+   "name": "2026 ABYSA Riverside Sr Girls Showcase",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "city": "Asheville, NC",
+   "ages": "U16–U19 Girls",
+   "venue": null,
+   "ncysaUrl": "https://www.ncsoccer.org/ncsanctionedtournamentpage/2026-abysa-riverside-sr-girls-showcase/",
+   "websiteUrl": "https://www.abysa.org/",
+   "logo": "https://www.ncsoccer.org/wp-content/uploads/sites/167/2025/11/ASHEVILLE-BUNCOMBE-YSAHIGHLAND-FC.jpg"
   }
  ]
 }
