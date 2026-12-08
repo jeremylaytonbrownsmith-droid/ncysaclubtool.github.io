@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-08T04:23:59.033Z",
+  "updated": "2026-12-08T18:25:01.349Z",
   "source": "https://playmetricssports.com/g/tournaments/138/North-Carolina",
-  "statedCount": 18,
-  "count": 18,
+  "statedCount": 19,
+  "count": 19,
   "complete": true,
   "tournaments": [
     {
@@ -212,6 +212,21 @@
       "scheduleUrl": null,
       "websiteUrl": "https://www.appfcacademy.com/",
       "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5819/logo"
+    },
+    {
+      "id": 133,
+      "name": "Seaside Classic",
+      "start": "2027-04-17",
+      "end": "2027-04-18",
+      "city": "Wilmington, NC",
+      "ages": "Male U9–U18 | Female U9–U15",
+      "venue": null,
+      "registrationOpen": true,
+      "registrationCloses": "2027-03-19",
+      "registerUrl": "https://soccer.sincsports.com/TTContent.aspx?tid=SSSCLA",
+      "scheduleUrl": null,
+      "websiteUrl": "https://www.hammerheads.soccer/tournaments",
+      "logo": null
     },
     {
       "id": 101,
