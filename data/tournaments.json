@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-09T05:45:15.038Z",
+  "updated": "2026-12-09T20:58:01.615Z",
   "source": "https://playmetricssports.com/g/tournaments/138/North-Carolina",
-  "statedCount": 22,
-  "count": 22,
+  "statedCount": 23,
+  "count": 23,
   "complete": true,
   "tournaments": [
     {
@@ -356,6 +356,21 @@
     },
     {
       "id": 136,
+      "name": "NC Fusion Cup",
+      "start": "2027-05-15",
+      "end": "2027-05-16",
+      "city": "Greensboro, NC",
+      "ages": "Male U8–U18 | Female U8–U18",
+      "venue": null,
+      "registrationOpen": true,
+      "registrationCloses": "2027-04-22",
+      "registerUrl": "https://soccer.sincsports.com/TTApply0.aspx?tid=WJMYST&tab=2&sub=0",
+      "scheduleUrl": "https://soccer.sincsports.com/schedule2.aspx?tid=WJMYST&tab=6&sub=2&Round=1",
+      "websiteUrl": "https://soccer.sincsports.com/details.aspx?tid=WJMYST&tab=1",
+      "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5828/logo"
+    },
+    {
+      "id": 137,
       "name": "NC Fusion Cup",
       "start": "2027-05-15",
       "end": "2027-05-16",
