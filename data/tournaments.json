@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-08T18:25:01.349Z",
+  "updated": "2026-12-09T05:45:15.038Z",
   "source": "https://playmetricssports.com/g/tournaments/138/North-Carolina",
-  "statedCount": 19,
-  "count": 19,
+  "statedCount": 22,
+  "count": 22,
   "complete": true,
   "tournaments": [
     {
@@ -183,6 +183,36 @@
       "ncysaUrl": "https://www.ncsoccer.org/ncsanctionedtournamentpage/2027-abysa-riverside-spring-kickoff-girls/"
     },
     {
+      "id": 135,
+      "name": "Southern Soccer Showcase",
+      "start": "2027-02-19",
+      "end": "2027-02-21",
+      "city": "Greensboro, NC",
+      "ages": "Male U10–U18 | Female U10–U18",
+      "venue": null,
+      "registrationOpen": true,
+      "registrationCloses": "2027-01-28",
+      "registerUrl": "https://soccer.sincsports.com/TTApply0.aspx?tid=ACCHALL&tab=2&sub=0",
+      "scheduleUrl": "https://soccer.sincsports.com/Schedule.aspx?tid=ACCHALL&tab=5&sub=2&Round=1",
+      "websiteUrl": "https://soccer.sincsports.com/details.aspx?tid=ACCHALL&tab=1",
+      "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5828/logo"
+    },
+    {
+      "id": 134,
+      "name": "Next Big Thing Cup",
+      "start": "2027-03-13",
+      "end": "2027-03-14",
+      "city": "Oxford, NC",
+      "ages": "Male U9–U18 | Female U9–U14",
+      "venue": null,
+      "registrationOpen": false,
+      "registrationCloses": "2027-02-13",
+      "registerUrl": "https://soccer.sincsports.com/register/start.aspx?tid=NBTSOC&tab=2&sub=0",
+      "scheduleUrl": null,
+      "websiteUrl": "https://soccer.sincsports.com/TTContent.aspx?tid=NBTSOC&tab=1",
+      "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5830/logo"
+    },
+    {
       "id": 100,
       "name": "2027 NCRT Beat the Heat",
       "start": "2027-04-10",
@@ -323,6 +353,21 @@
       "scheduleUrl": null,
       "websiteUrl": "https://www.impactfutbolclub.com/crossroads-classic",
       "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5820/logo"
+    },
+    {
+      "id": 136,
+      "name": "NC Fusion Cup",
+      "start": "2027-05-15",
+      "end": "2027-05-16",
+      "city": "Greensboro, NC",
+      "ages": "Male U8–U18 | Female U8–U18",
+      "venue": null,
+      "registrationOpen": true,
+      "registrationCloses": "2027-04-22",
+      "registerUrl": "https://soccer.sincsports.com/TTApply0.aspx?tid=WJMYST&tab=2&sub=0",
+      "scheduleUrl": "https://soccer.sincsports.com/schedule2.aspx?tid=WJMYST&tab=6&sub=2&Round=1",
+      "websiteUrl": "https://soccer.sincsports.com/details.aspx?tid=WJMYST&tab=1",
+      "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5828/logo"
     },
     {
       "id": 127,
