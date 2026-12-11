@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10T09:37:06.984Z",
+  "updated": "2026-12-11T05:53:06.346Z",
   "source": "https://playmetricssports.com/g/tournaments/138/North-Carolina",
-  "statedCount": 23,
-  "count": 23,
+  "statedCount": 24,
+  "count": 24,
   "complete": true,
   "tournaments": [
     {
@@ -165,6 +165,21 @@
       "clubUrl": "https://carolinacoreyouth.com/",
       "logo": "https://www.ncsoccer.org/wp-content/uploads/sites/167/2025/11/CAROLINA-CORE-FC-YOUTH.webp",
       "pm": false
+    },
+    {
+      "id": 168,
+      "name": "Go-forth HOME Services Winter Shootout",
+      "start": "2027-02-12",
+      "end": "2027-02-14",
+      "city": "Highpoint, NC",
+      "ages": "Male U9–U18, U18+ | Female U9–U14",
+      "venue": null,
+      "registrationOpen": false,
+      "registrationCloses": "2026-12-08",
+      "registerUrl": "https://soccer.sincsports.com/TTApply0.aspx?tid=PTFCJF&tab=2&sub=0",
+      "scheduleUrl": "https://soccer.sincsports.com/Schedule.aspx?tid=PTFCJF&tab=3&sub=1",
+      "websiteUrl": "https://ccfcyouth.com/tournaments/winter-shootout/",
+      "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5786/logo"
     },
     {
       "id": 97,

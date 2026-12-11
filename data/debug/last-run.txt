@@ -1,7 +1,7 @@
-PlayMetrics says 23 tournaments. Page loaded 10 from 1 data request(s).
-Paging info from PlayMetrics: {"pagination":{"page":1,"per_page":10,"total_pages":3,"total_items":23}}
+PlayMetrics says 24 tournaments. Page loaded 10 from 1 data request(s).
+Paging info from PlayMetrics: {"pagination":{"page":1,"per_page":10,"total_pages":3,"total_items":24}}
 Request: POST https://api.gb.playmetrics.com/external/tp/tournament_promotions/search?populate=public_rules_document_url,club_image_url,sanctioning_body_state_name body {"filters":{"genders":[],"dates":[],"name_contains":"","age_classifications":[],"adult_competition":false,"states":[],"sanctioning_bodies":[],"is_registration_open":false,"is_include_test_gbs":false,"state_sanctioning_body_id":138},"sort":["tournament_start_date-ASC"],"page":1,"per_page":10}
-After paging: 23 tournaments.
+After paging: 24 tournaments.
  2026-12-11  2026 NCFCY visitRaleigh.com Boys College Showcase  (Raleigh, NC)
  2027-01-22  2027 CISC Boys College Showcase presented by Novant Health  (Rock Hill, SC)
  2027-01-29  2027 CISC Girls College Showcase Present by Novant Health  (Rock Hill, SC)
@@ -11,6 +11,7 @@ After paging: 23 tournaments.
  2027-02-05  2027 MYSA Spring Shootout  (Mebane, NC)
  2027-02-06  2027 PGSA Beast of the East  (Greenville, NC)
  2027-02-06  PUMA KINGS Cup Boys 2027  (Charlotte, NC)
+ 2027-02-12  Go-forth HOME Services Winter Shootout  (Highpoint, NC)
  2027-02-13  2027 ABYSA Riverside Spring Kickoff – Girls  (Asheville, NC)
  2027-02-19  Southern Soccer Showcase  (Greensboro, NC)
  2027-03-13  Next Big Thing Cup  (Oxford, NC)
