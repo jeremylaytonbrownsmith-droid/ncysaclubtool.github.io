@@ -1,26 +1,10 @@
 {
-  "updated": "2026-12-13T21:34:49.072Z",
+  "updated": "2026-12-14T14:04:13.665Z",
   "source": "https://playmetricssports.com/g/tournaments/138/North-Carolina",
-  "statedCount": 24,
-  "count": 24,
+  "statedCount": 23,
+  "count": 23,
   "complete": true,
   "tournaments": [
-    {
-      "id": 105,
-      "name": "2026 NCFCY visitRaleigh.com Boys College Showcase",
-      "start": "2026-12-11",
-      "end": "2026-12-13",
-      "city": "Raleigh, NC",
-      "ages": "Male U15–U17, U18+",
-      "venue": null,
-      "registrationOpen": false,
-      "registrationCloses": "2026-10-20",
-      "registerUrl": "https://system.gotsport.com/event_regs/d68f5c2311",
-      "scheduleUrl": null,
-      "websiteUrl": "https://www.ncfcyouth.com/boys-college-showcase",
-      "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5831/logo",
-      "ncysaUrl": "https://www.ncsoccer.org/ncsanctionedtournamentpage/2026-ncfcy-visitraleigh-com-boys-college-showcase/"
-    },
     {
       "id": 94,
       "name": "2027 CISC Boys College Showcase presented by Novant Health",

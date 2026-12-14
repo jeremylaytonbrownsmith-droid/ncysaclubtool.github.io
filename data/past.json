@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T13:24:04.735Z",
+ "updated": "2026-12-14T14:03:57.579Z",
  "note": "Sanctioned tournaments that have already been played. Kept by scripts/archive-past.mjs.",
- "count": 29,
+ "count": 30,
  "tournaments": [
   {
    "id": "past-2026-csa-dsg-girls-invitational-2026-08-15",
@@ -350,6 +350,18 @@
    "ncysaUrl": "https://www.ncsoccer.org/ncsanctionedtournamentpage/2026-abysa-riverside-sr-girls-showcase/",
    "websiteUrl": "https://www.abysa.org/",
    "logo": "https://www.ncsoccer.org/wp-content/uploads/sites/167/2025/11/ASHEVILLE-BUNCOMBE-YSAHIGHLAND-FC.jpg"
+  },
+  {
+   "id": 105,
+   "name": "2026 NCFCY visitRaleigh.com Boys College Showcase",
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "city": "Raleigh, NC",
+   "ages": "Male U15–U17, U18+",
+   "venue": null,
+   "ncysaUrl": "https://www.ncsoccer.org/ncsanctionedtournamentpage/2026-ncfcy-visitraleigh-com-boys-college-showcase/",
+   "websiteUrl": "https://www.ncfcyouth.com/boys-college-showcase",
+   "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5831/logo"
   }
  ]
 }
