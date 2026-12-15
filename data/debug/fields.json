@@ -26,6 +26,7 @@
     "public_rules_document_url",
     "ref_assignor_email",
     "ref_assignor_name",
+    "ref_assignor_phone",
     "registration_end_date",
     "registration_link",
     "registration_start_date",

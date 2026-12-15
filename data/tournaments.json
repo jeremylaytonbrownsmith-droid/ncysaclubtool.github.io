@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-14T14:04:13.665Z",
+  "updated": "2026-12-15T12:00:34.469Z",
   "source": "https://playmetricssports.com/g/tournaments/138/North-Carolina",
-  "statedCount": 23,
-  "count": 23,
+  "statedCount": 24,
+  "count": 24,
   "complete": true,
   "tournaments": [
     {
@@ -382,6 +382,21 @@
       "scheduleUrl": "https://soccer.sincsports.com/schedule2.aspx?tid=WJMYST&tab=6&sub=2&Round=1",
       "websiteUrl": "https://soccer.sincsports.com/details.aspx?tid=WJMYST&tab=1",
       "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5828/logo"
+    },
+    {
+      "id": 173,
+      "name": "Riverside Summer Shootout Girls",
+      "start": "2027-08-20",
+      "end": "2027-08-22",
+      "city": "Asheville, NC",
+      "ages": "Female U9–U18",
+      "venue": null,
+      "registrationOpen": false,
+      "registrationCloses": "2027-08-02",
+      "registerUrl": "https://soccer.sincsports.com/details.aspx?tid=TRN198&tab=1",
+      "scheduleUrl": "https://soccer.sincsports.com/schedule.aspx?tid=TRN198&tab=3&sub=0",
+      "websiteUrl": "www.abysa.org",
+      "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5781/logo"
     },
     {
       "id": 127,
