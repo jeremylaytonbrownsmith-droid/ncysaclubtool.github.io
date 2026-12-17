@@ -19,6 +19,9 @@ const abbr = (name) => {
   }
   return null;
 };
+const GENERIC = new Set(['the','and','of','soccer','fc','sc','cup','shootout','tournament','classic','invitational','showcase','festival','winter','spring','summer','fall','boys','girls','youth','club','college','academy']);
+const words = (n) => new Set(String(n || '').toLowerCase().replace(/[^a-z\s-]/g, ' ').split(/[\s-]+/).filter((w) => w.length > 2 && !GENERIC.has(w)));
+const shared = (a, b) => { const B = words(b); return [...words(a)].filter((w) => B.has(w)).length; };
 const day = (iso) => Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5;
 const parse = (s) => { const t = s ? new Date(s + ' 12:00') : null; return t && !isNaN(t) ? t.toISOString().slice(0, 10) : null; };
 const today = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/New_York' })).toISOString().slice(0, 10);
@@ -51,7 +54,11 @@ const added = [];
 for (const x of extras.tournaments || []) {
   if ((x.end || x.start) < today) continue;
   const a = alias[x.assoc] || x.assoc;
-  const match = pm.find((t) => (abbr(t.name) === a || (x.assoc === 'FUNC' && /falcons united/i.test(t.name))) && Math.abs(day(t.start) - day(x.start)) <= 3);
+  const near = (t) => Math.abs(day(t.start) - day(x.start)) <= 3;
+  // Fallback (Dec 2026): when the PlayMetrics name has no club abbreviation, match on two or more
+  // shared distinctive words with the same dates, so the event is not listed twice.
+  const match = pm.find((t) => (abbr(t.name) === a || (x.assoc === 'FUNC' && /falcons united/i.test(t.name))) && near(t))
+    || pm.find((t) => near(t) && shared(t.name, x.name) >= 2);
   if (match) { if (x.url) match.ncysaUrl = x.url; continue; }
   const closes = parse(x.deadline);
   added.push({

@@ -133,24 +133,6 @@
       "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5798/logo"
     },
     {
-      "id": "ncysa-2027-ccfc-go-forth-home-services-shootout-2",
-      "name": "2027 CCFC Go Forth Home Services Shootout",
-      "start": "2027-02-12",
-      "end": "2027-02-14",
-      "city": "Asheboro / High Point / Kernersville, NC",
-      "ages": "U9–U14 Boys & Girls / U15–U19 Boys",
-      "venue": null,
-      "registrationOpen": true,
-      "registrationCloses": "2027-01-29",
-      "registerUrl": null,
-      "scheduleUrl": null,
-      "websiteUrl": "https://carolinacoreyouth.com/",
-      "ncysaUrl": "https://www.ncsoccer.org/ncsanctionedtournamentpage/2027-ccfc-go-forth-home-services-shootout-2/",
-      "clubUrl": "https://carolinacoreyouth.com/",
-      "logo": "https://www.ncsoccer.org/wp-content/uploads/sites/167/2025/11/CAROLINA-CORE-FC-YOUTH.webp",
-      "pm": false
-    },
-    {
       "id": 168,
       "name": "Go-forth HOME Services Winter Shootout",
       "start": "2027-02-12",
@@ -163,7 +145,8 @@
       "registerUrl": "https://soccer.sincsports.com/TTApply0.aspx?tid=PTFCJF&tab=2&sub=0",
       "scheduleUrl": "https://soccer.sincsports.com/Schedule.aspx?tid=PTFCJF&tab=3&sub=1",
       "websiteUrl": "https://ccfcyouth.com/tournaments/winter-shootout/",
-      "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5786/logo"
+      "logo": "https://api.gb.playmetrics.com/public/gbs/1207/clubs/5786/logo",
+      "ncysaUrl": "https://www.ncsoccer.org/ncsanctionedtournamentpage/2027-ccfc-go-forth-home-services-shootout-2/"
     },
     {
       "id": 97,
@@ -415,5 +398,5 @@
       "logoFrom": "ncysa"
     }
   ],
-  "notInPlayMetrics": 2
+  "notInPlayMetrics": 1
 }
