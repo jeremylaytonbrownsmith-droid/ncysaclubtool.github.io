@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:45:32.579Z",
+  "updated": "2026-12-18T00:34:58.639Z",
   "source": "https://playmetricssports.com/g/tournaments/138/North-Carolina",
   "statedCount": 24,
   "count": 24,
@@ -187,7 +187,7 @@
       "city": "Oxford, NC",
       "ages": "Male U9–U18 | Female U9–U14",
       "venue": null,
-      "registrationOpen": false,
+      "registrationOpen": true,
       "registrationCloses": "2027-02-13",
       "registerUrl": "https://soccer.sincsports.com/register/start.aspx?tid=NBTSOC&tab=2&sub=0",
       "scheduleUrl": null,
